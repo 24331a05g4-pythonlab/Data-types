@@ -1,0 +1,6 @@
+a=input("Enter your name: ")
+b=int(input("Enter your age: "))
+c=float(input("Enter your bank balance: "))
+print(a,type(a))
+print(b,type(b))
+print(c,type(c))
